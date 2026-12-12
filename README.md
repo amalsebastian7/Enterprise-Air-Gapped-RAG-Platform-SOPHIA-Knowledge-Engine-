@@ -18,10 +18,8 @@ Designed for high-compliance, zero-egress enterprise and regulated documentation
 
 ## System Architecture
 
-### Top-Layer Overview
 ![Top-Layer System Architecture](extensive-diagram.png)
 
-### End-to-End Pipeline & Guardrail Flow
 ![Detailed Air-Gapped RAG Architecture](top-layer-diagram.png)
 
 <details>
