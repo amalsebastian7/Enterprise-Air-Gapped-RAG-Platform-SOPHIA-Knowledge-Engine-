@@ -22,7 +22,7 @@ Designed for high-compliance, zero-egress enterprise and regulated documentation
 ![Top-Layer System Architecture](extensive-diagram.png)
 
 ### End-to-End Pipeline & Guardrail Flow
-![Detailed Air-Gapped RAG Architecture](./assets/extensive-diagram.png)
+![Detailed Air-Gapped RAG Architecture](top-layer-diagram.png)
 
 <details>
 <summary>Text Topology Reference</summary>
