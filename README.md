@@ -18,9 +18,9 @@ Designed for high-compliance, zero-egress enterprise and regulated documentation
 
 ## System Architecture
 
-![Top-Layer System Architecture](extensive-diagram.png)
+![Top-Layer System Architecture](top-layer-diagram.png)
 
-![Detailed Air-Gapped RAG Architecture](top-layer-diagram.png)
+![Detailed Air-Gapped RAG Architecture](extensive-diagram.png)
 
 <details>
 <summary>Text Topology Reference</summary>
